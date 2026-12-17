@@ -7,7 +7,7 @@
 一覧・詳細・「観た」と星評価・検索・発見パネルが使える。
 
 # デプロイURL
-(Vercelで公開したURLをここに書く)
+https://kadai05-refactor.vercel.app/
 
 # ログイン情報
 なし
